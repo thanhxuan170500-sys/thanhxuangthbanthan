@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 700px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.avatar {
+    width:80px;
+    border-radius: 50%;
+    margin: 15px 0;
+}
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+h2 {
+    color: #2980b9;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 5px;
+}
+
+p, li {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.social a {
+    display: inline-block;
+    margin-right: 15px;
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.facebook {
+    background-color: #1877f2;
+}
+
+.instagram {
+    background-color: #e84393;
+}
+
+.social a:hover {
+    opacity: 0.8;
+}
+
+/* CSS Document */
